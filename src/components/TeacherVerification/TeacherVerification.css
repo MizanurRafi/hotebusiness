@@ -1,0 +1,88 @@
+.verification-container {
+  font-family: sans-serif;
+  max-width: 600px;
+  margin: 50px auto;
+  padding: 30px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  background-color: #ffffff;
+}
+
+.title {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+.instruction-text {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+  line-height: 1.6;
+}
+
+.progress-bar-container {
+  width: 100%;
+  background-color: #e0e0e0;
+  border-radius: 5px;
+  margin-bottom: 30px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 20px;
+  background-color: #4caf50;
+  color: white;
+  text-align: center;
+  line-height: 20px;
+  transition: width 0.5s ease-in-out;
+}
+
+.checklist {
+  margin-bottom: 30px;
+}
+
+.check-item {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.check-item:last-child {
+  border-bottom: none;
+}
+
+.check-item span {
+  font-size: 16px;
+}
+
+.check {
+  color: green;
+  font-weight: bold;
+}
+
+.cross {
+  color: red;
+  font-weight: bold;
+}
+
+.action-section {
+  text-align: center;
+}
+
+.verify-button {
+  background-color: #2196F3; /* Blue */
+  color: white;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 5px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.verify-button:hover {
+  background-color: #1976D2;
+}
